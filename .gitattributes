@@ -1,0 +1,3 @@
+# A .bat with LF line endings does not run.
+*.bat text eol=crlf
+*.nsi text eol=crlf

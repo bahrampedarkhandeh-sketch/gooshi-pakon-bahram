@@ -1,0 +1,10 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(2, 0, 0, 0), prodvers=(2, 0, 0, 0)),
+  kids=[
+    StringFileInfo([StringTable("042904B0", [
+      StringStruct("CompanyName", "پدرخوانده — مهندس بهرام بهداد"),
+      StringStruct("FileDescription", "گوشی پاکن بهرام"),
+      StringStruct("FileVersion", "2.0.0"),
+      StringStruct("ProductName", "گوشی پاکن بهرام"),
+      StringStruct("ProductVersion", "2.0.0")])]),
+    VarFileInfo([VarStruct("Translation", [0x0429, 1200])])])
