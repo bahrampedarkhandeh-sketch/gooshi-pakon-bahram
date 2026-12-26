@@ -67,6 +67,10 @@ python make_icon.py
 
 این برنامه با مجوز [GPL-3.0](LICENSE) منتشر شده است. قطعات دیگران:
 
-PySide6 (LGPL)، PyAV و FFmpeg همراه با x264 و x265 (GPL)، Pillow، pillow-heif، فونت Vazirmatn (OFL) و adb از پروژهٔ اندروید (Apache 2.0).
+- رابط برنامه: PySide6 (LGPL)
+- خواندن ویدیو: PyAV و FFmpeg همراه با x264 و x265 (GPL)
+- خواندن عکس: Pillow و pillow-heif
+- فونت: Vazirmatn (OFL)
+- ارتباط با گوشی: adb از پروژهٔ اندروید (Apache 2.0)
 
 </div>
